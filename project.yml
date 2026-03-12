@@ -1,0 +1,17 @@
+name: Bellows
+options:
+  bundleIdPrefix: com.pranavgawaii
+targets:
+  Bellows:
+    type: application
+    platform: macOS
+    deploymentTarget: "10.15"
+    sources:
+      - path: LidAngleSensor
+      - path: Sounds
+    settings:
+      INFOPLIST_FILE: Info.plist
+      PRODUCT_BUNDLE_IDENTIFIER: com.pranavgawaii.Bellows
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      ENABLE_HARDENED_RUNTIME: YES
+      MACOSX_DEPLOYMENT_TARGET: "10.15"

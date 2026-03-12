@@ -1,0 +1,504 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0420D2E1134D66DB4497C090 /* harmonium-f4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2D321EDEA897C9F3975D65E0 /* harmonium-f4.wav */; };
+		04C766CC87D6A8D247A8C00B /* harmonium-g#3.wav in Resources */ = {isa = PBXBuildFile; fileRef = A35F0335AFA760599F8E1EBC /* harmonium-g#3.wav */; };
+		04DADD9A4B094EED9D1378F1 /* harmonium-f#4.wav in Resources */ = {isa = PBXBuildFile; fileRef = B90097526794DA798C4AC56C /* harmonium-f#4.wav */; };
+		070E667A0BF6377941234934 /* harmonium-c3.wav in Resources */ = {isa = PBXBuildFile; fileRef = 7FF04622AC3EACDADEE278B6 /* harmonium-c3.wav */; };
+		0F92E8584BA2581E986E0C65 /* harmonium-b4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9C204A86A6B10BA5ECD3E458 /* harmonium-b4.wav */; };
+		17C4B932BEB69ECA33098E23 /* harmonium-g#2.wav in Resources */ = {isa = PBXBuildFile; fileRef = B44830DD91A05B2424B0880B /* harmonium-g#2.wav */; };
+		2D764A87A5287DC4C1708391 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 225AAFBBF0CD2996820B3542 /* AppDelegate.m */; };
+		3EA001D77EE4C452110108C1 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 007E4CC6C8B89E4CACF34305 /* main.m */; };
+		418836263F540DFFC56FC984 /* harmonium-a2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 751E68A8A291B7AF7D5FF859 /* harmonium-a2.wav */; };
+		4ED4A777B81442772414316D /* harmonium-d4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 65A43927777002FF6393B37D /* harmonium-d4.wav */; };
+		50CC45F24E1E36BAFAF9C9F9 /* harmonium-e4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 709367E5E3BDD3186A687367 /* harmonium-e4.wav */; };
+		50D348053D72AD39D2B1A6D8 /* harmonium-c#2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 15BBAA60DB5DCC542134D685 /* harmonium-c#2.wav */; };
+		5A8A7A67E09C1ABFDBA3D56A /* harmonium-c#4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 43407C452347AE3DBD082F66 /* harmonium-c#4.wav */; };
+		5AD43EB1E9CFE7E3A8430AFF /* harmonium-f#3.wav in Resources */ = {isa = PBXBuildFile; fileRef = 10D04154AE4FE3AC24177D90 /* harmonium-f#3.wav */; };
+		6032B73DDD7F0C35EA10087C /* harmonium-f2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 85808C30CED9DD0717BC61F9 /* harmonium-f2.wav */; };
+		68C25478A8B83D16F3DF84A3 /* harmonium-d#2.wav in Resources */ = {isa = PBXBuildFile; fileRef = B5F5737A05DA27C680BD3B04 /* harmonium-d#2.wav */; };
+		69EA1899076674942423E504 /* harmonium-c#5.wav in Resources */ = {isa = PBXBuildFile; fileRef = 346F133631542BCC337E8E0A /* harmonium-c#5.wav */; };
+		6CA247550355D7FB41FBD20E /* harmonium-g3.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2A36C03E8C0882B1A8C21A25 /* harmonium-g3.wav */; };
+		6D8C64C9C42F9B2CD7EBF5BA /* harmonium-a#3.wav in Resources */ = {isa = PBXBuildFile; fileRef = 8FCF3B3C4573E6EBD3F721F3 /* harmonium-a#3.wav */; };
+		79ED65866A38F99010A32BA9 /* harmonium-e2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 8B77662C24E3C58C765C30F0 /* harmonium-e2.wav */; };
+		80994A85AC168D916D18D00D /* harmonium-d#3.wav in Resources */ = {isa = PBXBuildFile; fileRef = 79A62B88B48D77B2410B72C3 /* harmonium-d#3.wav */; };
+		8277DB08CE012D6C411BEECA /* harmonium-b2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6940F17E8F62E057DAADC24C /* harmonium-b2.wav */; };
+		82DA3477F006E0CF61E03559 /* harmonium-c4.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA595140A5AA33941F7F7119 /* harmonium-c4.wav */; };
+		854E3C05424B09F04E7BF264 /* harmonium-c5.wav in Resources */ = {isa = PBXBuildFile; fileRef = FD62CDDFA9599561A394C534 /* harmonium-c5.wav */; };
+		85F20B8B2A6EE0299090EC58 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 87E45DBAC3E3E1C4AED9DCA0 /* Assets.xcassets */; };
+		86B7481ED6C3467C45676767 /* harmonium-a#2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9188C71211092B346910A878 /* harmonium-a#2.wav */; };
+		88E5EA036D94E6605FC47C2F /* harmonium-a#4.wav in Resources */ = {isa = PBXBuildFile; fileRef = F1C76A4FECEC2489EF503C15 /* harmonium-a#4.wav */; };
+		8AD55F854178AC45760D656B /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = 3043595275435B6216AD47C7 /* MainMenu.xib */; };
+		8B0C333DBD0604C26E042EE7 /* harmonium-d#4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 5152982CED52358D252BD2F6 /* harmonium-d#4.wav */; };
+		9245F9E6B4F71CED102D8F23 /* harmonium-a4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 27A3C619695FDC481F152546 /* harmonium-a4.wav */; };
+		9ABE11C1D1DFADE015E1F4DB /* harmonium-g#4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 45481FFB3BC159D4828BFB29 /* harmonium-g#4.wav */; };
+		BA7DA8A6A5BD95EAEC253E2E /* harmonium-b3.wav in Resources */ = {isa = PBXBuildFile; fileRef = BFFE618DD79A85F7E8A9C2EA /* harmonium-b3.wav */; };
+		BF9C88E5F2B5FEADF66A1CF3 /* harmonium-f3.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6D3AB1D70DA636FB3F1BA818 /* harmonium-f3.wav */; };
+		C101CAD2BB3D8BCCBCF8CB51 /* harmonium-d3.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6777BE99EE253E950CFFC79D /* harmonium-d3.wav */; };
+		C9B23B50EC25F657FE9CDD11 /* harmonium-g4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 8AA429231833118C62CA28DC /* harmonium-g4.wav */; };
+		CD9216AB74643123BDF88B9B /* harmonium-c2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9F96AE7FDF76AD1A7A74DF35 /* harmonium-c2.wav */; };
+		DE8A1491654E590BE543C2DD /* LidAngleSensor.m in Sources */ = {isa = PBXBuildFile; fileRef = D6C9CBA3E5C6F7CBF9703907 /* LidAngleSensor.m */; };
+		E3A279122C0BF6ECAACD1DF7 /* HarmoniumAudioEngine.m in Sources */ = {isa = PBXBuildFile; fileRef = 15D34F3B9D37D4E01BDA56C0 /* HarmoniumAudioEngine.m */; };
+		E3D51ED7AEF47786E035230E /* NSLabel.m in Sources */ = {isa = PBXBuildFile; fileRef = 41E7B770FAFED379547542CC /* NSLabel.m */; };
+		E5C8F3593A67821255D16BB7 /* harmonium-g2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 85D9FCB75182C305FD18D128 /* harmonium-g2.wav */; };
+		E6462D96E336B656AEB797BE /* harmonium-e3.wav in Resources */ = {isa = PBXBuildFile; fileRef = 90404A5801FD95408C7AB2A2 /* harmonium-e3.wav */; };
+		E905DB0490D0A494ADB5BF13 /* harmonium-d2.wav in Resources */ = {isa = PBXBuildFile; fileRef = AEAA109F8367DE9CB365006A /* harmonium-d2.wav */; };
+		E9626F054C1CD447CE17F2B8 /* KeyCaptureView.m in Sources */ = {isa = PBXBuildFile; fileRef = 16CB6D0209DDF84B3CCF9A02 /* KeyCaptureView.m */; };
+		E980D300B7645AD3210E08E7 /* harmonium-a3.wav in Resources */ = {isa = PBXBuildFile; fileRef = 37172A1968B9BA040CB9065A /* harmonium-a3.wav */; };
+		F72675FBF576E9885F0E04F6 /* harmonium-f#2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9FCF0612A52CF25C6AABD6F2 /* harmonium-f#2.wav */; };
+		F8BD954E30270A79842327E7 /* harmonium-d5.wav in Resources */ = {isa = PBXBuildFile; fileRef = 941916CAFAB5CED0F5FC72D8 /* harmonium-d5.wav */; };
+		FF25F00A85AC556208463EA0 /* harmonium-c#3.wav in Resources */ = {isa = PBXBuildFile; fileRef = E2FCE1B247E828E21B5C7F1E /* harmonium-c#3.wav */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		007E4CC6C8B89E4CACF34305 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		10D04154AE4FE3AC24177D90 /* harmonium-f#3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-f#3.wav"; sourceTree = "<group>"; };
+		139273A187A225AFEF8D0233 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainMenu.xib; sourceTree = "<group>"; };
+		14B9A13BD3EE45BA297D34B2 /* NSLabel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NSLabel.h; sourceTree = "<group>"; };
+		15BBAA60DB5DCC542134D685 /* harmonium-c#2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-c#2.wav"; sourceTree = "<group>"; };
+		15D34F3B9D37D4E01BDA56C0 /* HarmoniumAudioEngine.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = HarmoniumAudioEngine.m; sourceTree = "<group>"; };
+		16CB6D0209DDF84B3CCF9A02 /* KeyCaptureView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = KeyCaptureView.m; sourceTree = "<group>"; };
+		1DBD1107EF8B5587D04BB04D /* KeyCaptureView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = KeyCaptureView.h; sourceTree = "<group>"; };
+		225AAFBBF0CD2996820B3542 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		27A3C619695FDC481F152546 /* harmonium-a4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-a4.wav"; sourceTree = "<group>"; };
+		2A36C03E8C0882B1A8C21A25 /* harmonium-g3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-g3.wav"; sourceTree = "<group>"; };
+		2D321EDEA897C9F3975D65E0 /* harmonium-f4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-f4.wav"; sourceTree = "<group>"; };
+		346F133631542BCC337E8E0A /* harmonium-c#5.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-c#5.wav"; sourceTree = "<group>"; };
+		37172A1968B9BA040CB9065A /* harmonium-a3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-a3.wav"; sourceTree = "<group>"; };
+		41E7B770FAFED379547542CC /* NSLabel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NSLabel.m; sourceTree = "<group>"; };
+		43407C452347AE3DBD082F66 /* harmonium-c#4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-c#4.wav"; sourceTree = "<group>"; };
+		45481FFB3BC159D4828BFB29 /* harmonium-g#4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-g#4.wav"; sourceTree = "<group>"; };
+		5152982CED52358D252BD2F6 /* harmonium-d#4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-d#4.wav"; sourceTree = "<group>"; };
+		65A43927777002FF6393B37D /* harmonium-d4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-d4.wav"; sourceTree = "<group>"; };
+		6777BE99EE253E950CFFC79D /* harmonium-d3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-d3.wav"; sourceTree = "<group>"; };
+		6940F17E8F62E057DAADC24C /* harmonium-b2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-b2.wav"; sourceTree = "<group>"; };
+		6D3AB1D70DA636FB3F1BA818 /* harmonium-f3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-f3.wav"; sourceTree = "<group>"; };
+		709367E5E3BDD3186A687367 /* harmonium-e4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-e4.wav"; sourceTree = "<group>"; };
+		751E68A8A291B7AF7D5FF859 /* harmonium-a2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-a2.wav"; sourceTree = "<group>"; };
+		79A62B88B48D77B2410B72C3 /* harmonium-d#3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-d#3.wav"; sourceTree = "<group>"; };
+		7FF04622AC3EACDADEE278B6 /* harmonium-c3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-c3.wav"; sourceTree = "<group>"; };
+		85808C30CED9DD0717BC61F9 /* harmonium-f2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-f2.wav"; sourceTree = "<group>"; };
+		85D9FCB75182C305FD18D128 /* harmonium-g2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-g2.wav"; sourceTree = "<group>"; };
+		87E45DBAC3E3E1C4AED9DCA0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8AA429231833118C62CA28DC /* harmonium-g4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-g4.wav"; sourceTree = "<group>"; };
+		8B77662C24E3C58C765C30F0 /* harmonium-e2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-e2.wav"; sourceTree = "<group>"; };
+		8FCF3B3C4573E6EBD3F721F3 /* harmonium-a#3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-a#3.wav"; sourceTree = "<group>"; };
+		90404A5801FD95408C7AB2A2 /* harmonium-e3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-e3.wav"; sourceTree = "<group>"; };
+		9188C71211092B346910A878 /* harmonium-a#2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-a#2.wav"; sourceTree = "<group>"; };
+		941916CAFAB5CED0F5FC72D8 /* harmonium-d5.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-d5.wav"; sourceTree = "<group>"; };
+		99A7DCC64493934FA0B8DA93 /* LidAngleSensor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LidAngleSensor.h; sourceTree = "<group>"; };
+		9C204A86A6B10BA5ECD3E458 /* harmonium-b4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-b4.wav"; sourceTree = "<group>"; };
+		9F96AE7FDF76AD1A7A74DF35 /* harmonium-c2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-c2.wav"; sourceTree = "<group>"; };
+		9FCF0612A52CF25C6AABD6F2 /* harmonium-f#2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-f#2.wav"; sourceTree = "<group>"; };
+		A226D27244C34206D031D6DA /* HarmoniumAudioEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = HarmoniumAudioEngine.h; sourceTree = "<group>"; };
+		A35F0335AFA760599F8E1EBC /* harmonium-g#3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-g#3.wav"; sourceTree = "<group>"; };
+		AA595140A5AA33941F7F7119 /* harmonium-c4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-c4.wav"; sourceTree = "<group>"; };
+		AEAA109F8367DE9CB365006A /* harmonium-d2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-d2.wav"; sourceTree = "<group>"; };
+		B44830DD91A05B2424B0880B /* harmonium-g#2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-g#2.wav"; sourceTree = "<group>"; };
+		B5F5737A05DA27C680BD3B04 /* harmonium-d#2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-d#2.wav"; sourceTree = "<group>"; };
+		B90097526794DA798C4AC56C /* harmonium-f#4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-f#4.wav"; sourceTree = "<group>"; };
+		BFFE618DD79A85F7E8A9C2EA /* harmonium-b3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-b3.wav"; sourceTree = "<group>"; };
+		C8652BB4C9DF3EEF50252941 /* Bellows.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bellows.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA84FC5090F79DA255743F88 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		D6C9CBA3E5C6F7CBF9703907 /* LidAngleSensor.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LidAngleSensor.m; sourceTree = "<group>"; };
+		E2FCE1B247E828E21B5C7F1E /* harmonium-c#3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-c#3.wav"; sourceTree = "<group>"; };
+		F1C76A4FECEC2489EF503C15 /* harmonium-a#4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-a#4.wav"; sourceTree = "<group>"; };
+		FD62CDDFA9599561A394C534 /* harmonium-c5.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "harmonium-c5.wav"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5BFFDF3A9D8374F4F698A394 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				9188C71211092B346910A878 /* harmonium-a#2.wav */,
+				8FCF3B3C4573E6EBD3F721F3 /* harmonium-a#3.wav */,
+				F1C76A4FECEC2489EF503C15 /* harmonium-a#4.wav */,
+				751E68A8A291B7AF7D5FF859 /* harmonium-a2.wav */,
+				37172A1968B9BA040CB9065A /* harmonium-a3.wav */,
+				27A3C619695FDC481F152546 /* harmonium-a4.wav */,
+				6940F17E8F62E057DAADC24C /* harmonium-b2.wav */,
+				BFFE618DD79A85F7E8A9C2EA /* harmonium-b3.wav */,
+				9C204A86A6B10BA5ECD3E458 /* harmonium-b4.wav */,
+				15BBAA60DB5DCC542134D685 /* harmonium-c#2.wav */,
+				E2FCE1B247E828E21B5C7F1E /* harmonium-c#3.wav */,
+				43407C452347AE3DBD082F66 /* harmonium-c#4.wav */,
+				346F133631542BCC337E8E0A /* harmonium-c#5.wav */,
+				9F96AE7FDF76AD1A7A74DF35 /* harmonium-c2.wav */,
+				7FF04622AC3EACDADEE278B6 /* harmonium-c3.wav */,
+				AA595140A5AA33941F7F7119 /* harmonium-c4.wav */,
+				FD62CDDFA9599561A394C534 /* harmonium-c5.wav */,
+				B5F5737A05DA27C680BD3B04 /* harmonium-d#2.wav */,
+				79A62B88B48D77B2410B72C3 /* harmonium-d#3.wav */,
+				5152982CED52358D252BD2F6 /* harmonium-d#4.wav */,
+				AEAA109F8367DE9CB365006A /* harmonium-d2.wav */,
+				6777BE99EE253E950CFFC79D /* harmonium-d3.wav */,
+				65A43927777002FF6393B37D /* harmonium-d4.wav */,
+				941916CAFAB5CED0F5FC72D8 /* harmonium-d5.wav */,
+				8B77662C24E3C58C765C30F0 /* harmonium-e2.wav */,
+				90404A5801FD95408C7AB2A2 /* harmonium-e3.wav */,
+				709367E5E3BDD3186A687367 /* harmonium-e4.wav */,
+				9FCF0612A52CF25C6AABD6F2 /* harmonium-f#2.wav */,
+				10D04154AE4FE3AC24177D90 /* harmonium-f#3.wav */,
+				B90097526794DA798C4AC56C /* harmonium-f#4.wav */,
+				85808C30CED9DD0717BC61F9 /* harmonium-f2.wav */,
+				6D3AB1D70DA636FB3F1BA818 /* harmonium-f3.wav */,
+				2D321EDEA897C9F3975D65E0 /* harmonium-f4.wav */,
+				B44830DD91A05B2424B0880B /* harmonium-g#2.wav */,
+				A35F0335AFA760599F8E1EBC /* harmonium-g#3.wav */,
+				45481FFB3BC159D4828BFB29 /* harmonium-g#4.wav */,
+				85D9FCB75182C305FD18D128 /* harmonium-g2.wav */,
+				2A36C03E8C0882B1A8C21A25 /* harmonium-g3.wav */,
+				8AA429231833118C62CA28DC /* harmonium-g4.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		712B359BFDD833A9D4F6DB51 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C8652BB4C9DF3EEF50252941 /* Bellows.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88C5C5C804593845062E86ED /* LidAngleSensor */ = {
+			isa = PBXGroup;
+			children = (
+				CA84FC5090F79DA255743F88 /* AppDelegate.h */,
+				225AAFBBF0CD2996820B3542 /* AppDelegate.m */,
+				87E45DBAC3E3E1C4AED9DCA0 /* Assets.xcassets */,
+				A226D27244C34206D031D6DA /* HarmoniumAudioEngine.h */,
+				15D34F3B9D37D4E01BDA56C0 /* HarmoniumAudioEngine.m */,
+				1DBD1107EF8B5587D04BB04D /* KeyCaptureView.h */,
+				16CB6D0209DDF84B3CCF9A02 /* KeyCaptureView.m */,
+				99A7DCC64493934FA0B8DA93 /* LidAngleSensor.h */,
+				D6C9CBA3E5C6F7CBF9703907 /* LidAngleSensor.m */,
+				007E4CC6C8B89E4CACF34305 /* main.m */,
+				14B9A13BD3EE45BA297D34B2 /* NSLabel.h */,
+				41E7B770FAFED379547542CC /* NSLabel.m */,
+				3043595275435B6216AD47C7 /* MainMenu.xib */,
+			);
+			path = LidAngleSensor;
+			sourceTree = "<group>";
+		};
+		E408A1C782039B71A20EC86F = {
+			isa = PBXGroup;
+			children = (
+				88C5C5C804593845062E86ED /* LidAngleSensor */,
+				5BFFDF3A9D8374F4F698A394 /* Sounds */,
+				712B359BFDD833A9D4F6DB51 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4C9B2F2832D76D59723B6445 /* Bellows */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 01BD15ECB7695C9633ED9284 /* Build configuration list for PBXNativeTarget "Bellows" */;
+			buildPhases = (
+				9C7FBC4725AC6BDF34E8F2AD /* Sources */,
+				A559F7CC155DC6BD6CBB0A57 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Bellows;
+			packageProductDependencies = (
+			);
+			productName = Bellows;
+			productReference = C8652BB4C9DF3EEF50252941 /* Bellows.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		419C46DD4643929090075917 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 7F69766E9492F53EA1ABAABD /* Build configuration list for PBXProject "Bellows" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E408A1C782039B71A20EC86F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 712B359BFDD833A9D4F6DB51 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4C9B2F2832D76D59723B6445 /* Bellows */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A559F7CC155DC6BD6CBB0A57 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				85F20B8B2A6EE0299090EC58 /* Assets.xcassets in Resources */,
+				8AD55F854178AC45760D656B /* MainMenu.xib in Resources */,
+				86B7481ED6C3467C45676767 /* harmonium-a#2.wav in Resources */,
+				6D8C64C9C42F9B2CD7EBF5BA /* harmonium-a#3.wav in Resources */,
+				88E5EA036D94E6605FC47C2F /* harmonium-a#4.wav in Resources */,
+				418836263F540DFFC56FC984 /* harmonium-a2.wav in Resources */,
+				E980D300B7645AD3210E08E7 /* harmonium-a3.wav in Resources */,
+				9245F9E6B4F71CED102D8F23 /* harmonium-a4.wav in Resources */,
+				8277DB08CE012D6C411BEECA /* harmonium-b2.wav in Resources */,
+				BA7DA8A6A5BD95EAEC253E2E /* harmonium-b3.wav in Resources */,
+				0F92E8584BA2581E986E0C65 /* harmonium-b4.wav in Resources */,
+				50D348053D72AD39D2B1A6D8 /* harmonium-c#2.wav in Resources */,
+				FF25F00A85AC556208463EA0 /* harmonium-c#3.wav in Resources */,
+				5A8A7A67E09C1ABFDBA3D56A /* harmonium-c#4.wav in Resources */,
+				69EA1899076674942423E504 /* harmonium-c#5.wav in Resources */,
+				CD9216AB74643123BDF88B9B /* harmonium-c2.wav in Resources */,
+				070E667A0BF6377941234934 /* harmonium-c3.wav in Resources */,
+				82DA3477F006E0CF61E03559 /* harmonium-c4.wav in Resources */,
+				854E3C05424B09F04E7BF264 /* harmonium-c5.wav in Resources */,
+				68C25478A8B83D16F3DF84A3 /* harmonium-d#2.wav in Resources */,
+				80994A85AC168D916D18D00D /* harmonium-d#3.wav in Resources */,
+				8B0C333DBD0604C26E042EE7 /* harmonium-d#4.wav in Resources */,
+				E905DB0490D0A494ADB5BF13 /* harmonium-d2.wav in Resources */,
+				C101CAD2BB3D8BCCBCF8CB51 /* harmonium-d3.wav in Resources */,
+				4ED4A777B81442772414316D /* harmonium-d4.wav in Resources */,
+				F8BD954E30270A79842327E7 /* harmonium-d5.wav in Resources */,
+				79ED65866A38F99010A32BA9 /* harmonium-e2.wav in Resources */,
+				E6462D96E336B656AEB797BE /* harmonium-e3.wav in Resources */,
+				50CC45F24E1E36BAFAF9C9F9 /* harmonium-e4.wav in Resources */,
+				F72675FBF576E9885F0E04F6 /* harmonium-f#2.wav in Resources */,
+				5AD43EB1E9CFE7E3A8430AFF /* harmonium-f#3.wav in Resources */,
+				04DADD9A4B094EED9D1378F1 /* harmonium-f#4.wav in Resources */,
+				6032B73DDD7F0C35EA10087C /* harmonium-f2.wav in Resources */,
+				BF9C88E5F2B5FEADF66A1CF3 /* harmonium-f3.wav in Resources */,
+				0420D2E1134D66DB4497C090 /* harmonium-f4.wav in Resources */,
+				17C4B932BEB69ECA33098E23 /* harmonium-g#2.wav in Resources */,
+				04C766CC87D6A8D247A8C00B /* harmonium-g#3.wav in Resources */,
+				9ABE11C1D1DFADE015E1F4DB /* harmonium-g#4.wav in Resources */,
+				E5C8F3593A67821255D16BB7 /* harmonium-g2.wav in Resources */,
+				6CA247550355D7FB41FBD20E /* harmonium-g3.wav in Resources */,
+				C9B23B50EC25F657FE9CDD11 /* harmonium-g4.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9C7FBC4725AC6BDF34E8F2AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D764A87A5287DC4C1708391 /* AppDelegate.m in Sources */,
+				E3A279122C0BF6ECAACD1DF7 /* HarmoniumAudioEngine.m in Sources */,
+				E9626F054C1CD447CE17F2B8 /* KeyCaptureView.m in Sources */,
+				DE8A1491654E590BE543C2DD /* LidAngleSensor.m in Sources */,
+				E3D51ED7AEF47786E035230E /* NSLabel.m in Sources */,
+				3EA001D77EE4C452110108C1 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		3043595275435B6216AD47C7 /* MainMenu.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				139273A187A225AFEF8D0233 /* Base */,
+			);
+			name = MainMenu.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		05CDC78A223DE9982AED748B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6B16CCF646F4BA159E80759A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pranavgawaii.Bellows;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		A30A6DE51982DC57D1D9DC41 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pranavgawaii.Bellows;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		CD93EF147F0C1E52E266D94F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01BD15ECB7695C9633ED9284 /* Build configuration list for PBXNativeTarget "Bellows" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A30A6DE51982DC57D1D9DC41 /* Debug */,
+				6B16CCF646F4BA159E80759A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7F69766E9492F53EA1ABAABD /* Build configuration list for PBXProject "Bellows" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CD93EF147F0C1E52E266D94F /* Debug */,
+				05CDC78A223DE9982AED748B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 419C46DD4643929090075917 /* Project object */;
+}
